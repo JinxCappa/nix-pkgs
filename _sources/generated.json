@@ -256,12 +256,12 @@
             "name": null,
             "owner": "vectordotdev",
             "repo": "vector",
-            "rev": "v0.62.0",
-            "sha256": "sha256-6036j5ZmzVQVwqxlyguGm3gU2SMvU5ufUe4ZXJZKupo=",
+            "rev": "v0.63.0",
+            "sha256": "sha256-ZlfIWwRgPgHR8+55AVEF2k+BvO2DylUoWuFHMS+0q8c=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.62.0"
+        "version": "v0.63.0"
     },
     "victoriametrics-cluster": {
         "cargoLock": null,

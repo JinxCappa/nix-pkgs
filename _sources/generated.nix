@@ -139,13 +139,13 @@
   };
   vector = {
     pname = "vector";
-    version = "v0.62.0";
+    version = "v0.63.0";
     src = fetchFromGitHub {
       owner = "vectordotdev";
       repo = "vector";
-      rev = "v0.62.0";
+      rev = "v0.63.0";
       fetchSubmodules = false;
-      sha256 = "sha256-6036j5ZmzVQVwqxlyguGm3gU2SMvU5ufUe4ZXJZKupo=";
+      sha256 = "sha256-ZlfIWwRgPgHR8+55AVEF2k+BvO2DylUoWuFHMS+0q8c=";
     };
   };
   victoriametrics-cluster = {
