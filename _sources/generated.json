@@ -37,7 +37,7 @@
     },
     "deploy-rs": {
         "cargoLock": null,
-        "date": "2026-10-20",
+        "date": "2026-12-01",
         "extract": null,
         "name": "deploy-rs",
         "passthru": null,
@@ -49,12 +49,12 @@
             "name": null,
             "owner": "serokell",
             "repo": "deploy-rs",
-            "rev": "1cec0527bd09074bbee6d4461900ce5d58267217",
-            "sha256": "sha256-eINUtQW48bf9G3EYprthHMll8VDKxaXQP52TZFuwMmE=",
+            "rev": "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3",
+            "sha256": "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "1cec0527bd09074bbee6d4461900ce5d58267217"
+        "version": "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3"
     },
     "netbird": {
         "cargoLock": null,
