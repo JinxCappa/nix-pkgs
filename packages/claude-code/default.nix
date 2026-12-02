@@ -13,7 +13,7 @@ buildNpmPackage {
   # npmDepsHash needs to be updated manually when version changes
   # Run: npm install --package-lock-only @anthropic-ai/claude-code@VERSION
   # Then: prefetch-npm-deps package-lock.json
-  npmDepsHash = "sha256-7SquYhUNhtA4wqIyEaC/3N/Y1BPP9Yhd8lrFa7JGYa4=";
+  npmDepsHash = "sha256-JCzscJpRviV91B7VFPVyIrrA9CaZ5HMv6sH1PPgNeE0=";
 
   postPatch = ''
     cp ${./package-lock.json} package-lock.json
