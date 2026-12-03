@@ -172,7 +172,7 @@
     },
     "sops-install-secrets": {
         "cargoLock": null,
-        "date": "2026-11-23",
+        "date": "2026-12-03",
         "extract": null,
         "name": "sops-install-secrets",
         "passthru": null,
@@ -184,12 +184,12 @@
             "name": null,
             "owner": "Mic92",
             "repo": "sops-nix",
-            "rev": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
-            "sha256": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY=",
+            "rev": "3ff784e2712f4eb94d8f4525710008c73e050f2d",
+            "sha256": "sha256-RQIgMGGJek6BsiLIS4ahsLx2agij1PQExO9lx7Fd76M=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "d5abe5e53200ad48254e8e6bd95e6cef94e66577"
+        "version": "3ff784e2712f4eb94d8f4525710008c73e050f2d"
     },
     "technitium-dns-server": {
         "cargoLock": null,

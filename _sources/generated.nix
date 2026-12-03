@@ -100,15 +100,15 @@
   };
   sops-install-secrets = {
     pname = "sops-install-secrets";
-    version = "d5abe5e53200ad48254e8e6bd95e6cef94e66577";
+    version = "3ff784e2712f4eb94d8f4525710008c73e050f2d";
     src = fetchFromGitHub {
       owner = "Mic92";
       repo = "sops-nix";
-      rev = "d5abe5e53200ad48254e8e6bd95e6cef94e66577";
+      rev = "3ff784e2712f4eb94d8f4525710008c73e050f2d";
       fetchSubmodules = false;
-      sha256 = "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY=";
+      sha256 = "sha256-RQIgMGGJek6BsiLIS4ahsLx2agij1PQExO9lx7Fd76M=";
     };
-    date = "2026-11-23";
+    date = "2026-12-03";
   };
   technitium-dns-server = {
     pname = "technitium-dns-server";
