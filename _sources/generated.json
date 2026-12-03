@@ -79,7 +79,7 @@
     },
     "oh-my-zsh": {
         "cargoLock": null,
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "extract": null,
         "name": "oh-my-zsh",
         "passthru": null,
@@ -91,12 +91,12 @@
             "name": null,
             "owner": "ohmyzsh",
             "repo": "ohmyzsh",
-            "rev": "8ba0ed4edeee39d4a00796279362a131056ad809",
-            "sha256": "sha256-XeNtsek52mUcxnMlEJzYwCaTwBzKkoT6N5rzFKQ0w7g=",
+            "rev": "c0bd15e9cb0e431d1806b11b250097cb555bf5b2",
+            "sha256": "sha256-ARcH+p/sqYrCjFQwT2BU3JZc1awBGpuO+lwhmp1iKA8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "8ba0ed4edeee39d4a00796279362a131056ad809"
+        "version": "c0bd15e9cb0e431d1806b11b250097cb555bf5b2"
     },
     "openbao": {
         "cargoLock": null,
@@ -184,12 +184,12 @@
             "name": null,
             "owner": "Mic92",
             "repo": "sops-nix",
-            "rev": "3ff784e2712f4eb94d8f4525710008c73e050f2d",
-            "sha256": "sha256-RQIgMGGJek6BsiLIS4ahsLx2agij1PQExO9lx7Fd76M=",
+            "rev": "d797e27c9d03344ffafabb8552549441517b04df",
+            "sha256": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "3ff784e2712f4eb94d8f4525710008c73e050f2d"
+        "version": "d797e27c9d03344ffafabb8552549441517b04df"
     },
     "technitium-dns-server": {
         "cargoLock": null,

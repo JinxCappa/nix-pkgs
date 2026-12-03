@@ -50,15 +50,15 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "8ba0ed4edeee39d4a00796279362a131056ad809";
+    version = "c0bd15e9cb0e431d1806b11b250097cb555bf5b2";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "8ba0ed4edeee39d4a00796279362a131056ad809";
+      rev = "c0bd15e9cb0e431d1806b11b250097cb555bf5b2";
       fetchSubmodules = false;
-      sha256 = "sha256-XeNtsek52mUcxnMlEJzYwCaTwBzKkoT6N5rzFKQ0w7g=";
+      sha256 = "sha256-ARcH+p/sqYrCjFQwT2BU3JZc1awBGpuO+lwhmp1iKA8=";
     };
-    date = "2026-12-02";
+    date = "2026-12-03";
   };
   openbao = {
     pname = "openbao";
@@ -100,13 +100,13 @@
   };
   sops-install-secrets = {
     pname = "sops-install-secrets";
-    version = "3ff784e2712f4eb94d8f4525710008c73e050f2d";
+    version = "d797e27c9d03344ffafabb8552549441517b04df";
     src = fetchFromGitHub {
       owner = "Mic92";
       repo = "sops-nix";
-      rev = "3ff784e2712f4eb94d8f4525710008c73e050f2d";
+      rev = "d797e27c9d03344ffafabb8552549441517b04df";
       fetchSubmodules = false;
-      sha256 = "sha256-RQIgMGGJek6BsiLIS4ahsLx2agij1PQExO9lx7Fd76M=";
+      sha256 = "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=";
     };
     date = "2026-12-03";
   };
