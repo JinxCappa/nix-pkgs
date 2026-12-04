@@ -79,7 +79,7 @@
     },
     "oh-my-zsh": {
         "cargoLock": null,
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "extract": null,
         "name": "oh-my-zsh",
         "passthru": null,
@@ -91,12 +91,12 @@
             "name": null,
             "owner": "ohmyzsh",
             "repo": "ohmyzsh",
-            "rev": "0714031cf8da9fcb14662af317de5d4feb93319f",
-            "sha256": "sha256-9+nz8at/ELAXftr9EC3UaSn3IDe97RdACPiDWx758YM=",
+            "rev": "bb9193fa45531ff70a9beb969ddca40d5f3c8cb3",
+            "sha256": "sha256-kFGdUxJsN/ExSec7vRPNOFa3ZABdOktXyFS+yTUltb8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "0714031cf8da9fcb14662af317de5d4feb93319f"
+        "version": "bb9193fa45531ff70a9beb969ddca40d5f3c8cb3"
     },
     "openbao": {
         "cargoLock": null,
@@ -128,11 +128,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-YkZBXBjT1joUIGsfm89MWMD5RtD4Q1jVSoQKLs87kfk=",
+            "sha256": "sha256-hfVCvOraDAEDV3rdpyl57cchWKfUYWnOzqNSLkR+tPk=",
             "type": "url",
             "url": "https://static.remotepc.com/downloads/rpc/310320/remotepc-host.deb"
         },
-        "version": "6.12.5"
+        "version": "6.12.7"
     },
     "remotepc-host-pi64": {
         "cargoLock": null,
