@@ -19,10 +19,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.335";
+    version = "2.1.336";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.335.tgz";
-      sha256 = "sha256-hOhOPl/SPjSlZb7+CHKiEQwCj5zI8Y2qq6s/xZejFMc=";
+      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.336.tgz";
+      sha256 = "sha256-Bv0bIsjk7I0Esvvs/QT60wzIump0YyIAR0gfsGF9ofc=";
     };
   };
   deploy-rs = {
@@ -50,13 +50,13 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "c0bd15e9cb0e431d1806b11b250097cb555bf5b2";
+    version = "0714031cf8da9fcb14662af317de5d4feb93319f";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "c0bd15e9cb0e431d1806b11b250097cb555bf5b2";
+      rev = "0714031cf8da9fcb14662af317de5d4feb93319f";
       fetchSubmodules = false;
-      sha256 = "sha256-ARcH+p/sqYrCjFQwT2BU3JZc1awBGpuO+lwhmp1iKA8=";
+      sha256 = "sha256-9+nz8at/ELAXftr9EC3UaSn3IDe97RdACPiDWx758YM=";
     };
     date = "2026-12-03";
   };

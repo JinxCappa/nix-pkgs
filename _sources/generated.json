@@ -29,11 +29,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-hOhOPl/SPjSlZb7+CHKiEQwCj5zI8Y2qq6s/xZejFMc=",
+            "sha256": "sha256-Bv0bIsjk7I0Esvvs/QT60wzIump0YyIAR0gfsGF9ofc=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.335.tgz"
+            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.336.tgz"
         },
-        "version": "2.1.335"
+        "version": "2.1.336"
     },
     "deploy-rs": {
         "cargoLock": null,
@@ -91,12 +91,12 @@
             "name": null,
             "owner": "ohmyzsh",
             "repo": "ohmyzsh",
-            "rev": "c0bd15e9cb0e431d1806b11b250097cb555bf5b2",
-            "sha256": "sha256-ARcH+p/sqYrCjFQwT2BU3JZc1awBGpuO+lwhmp1iKA8=",
+            "rev": "0714031cf8da9fcb14662af317de5d4feb93319f",
+            "sha256": "sha256-9+nz8at/ELAXftr9EC3UaSn3IDe97RdACPiDWx758YM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "c0bd15e9cb0e431d1806b11b250097cb555bf5b2"
+        "version": "0714031cf8da9fcb14662af317de5d4feb93319f"
     },
     "openbao": {
         "cargoLock": null,
