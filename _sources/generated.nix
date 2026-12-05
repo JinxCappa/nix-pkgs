@@ -19,23 +19,23 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.336";
+    version = "2.1.337";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.336.tgz";
-      sha256 = "sha256-Bv0bIsjk7I0Esvvs/QT60wzIump0YyIAR0gfsGF9ofc=";
+      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.337.tgz";
+      sha256 = "sha256-kThFVzXdZtaQFr48PVq0kO5btsxpHCuGCf2canRvWKA=";
     };
   };
   deploy-rs = {
     pname = "deploy-rs";
-    version = "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3";
+    version = "34e1c5895f8bfd00e2dfb12548c0041407dce717";
     src = fetchFromGitHub {
       owner = "serokell";
       repo = "deploy-rs";
-      rev = "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3";
+      rev = "34e1c5895f8bfd00e2dfb12548c0041407dce717";
       fetchSubmodules = false;
-      sha256 = "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=";
+      sha256 = "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=";
     };
-    date = "2026-12-01";
+    date = "2026-12-04";
   };
   netbird = {
     pname = "netbird";
@@ -50,13 +50,13 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "bb9193fa45531ff70a9beb969ddca40d5f3c8cb3";
+    version = "2dee1cb94f5221de0bc13f4f3fa3680d58207f9e";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "bb9193fa45531ff70a9beb969ddca40d5f3c8cb3";
+      rev = "2dee1cb94f5221de0bc13f4f3fa3680d58207f9e";
       fetchSubmodules = false;
-      sha256 = "sha256-kFGdUxJsN/ExSec7vRPNOFa3ZABdOktXyFS+yTUltb8=";
+      sha256 = "sha256-y5I3Ejb2hB9rrMzGzZWi2krAEY4DsTMCaO24YZwYfpY=";
     };
     date = "2026-12-04";
   };
