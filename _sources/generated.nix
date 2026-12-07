@@ -100,15 +100,15 @@
   };
   sops-install-secrets = {
     pname = "sops-install-secrets";
-    version = "d797e27c9d03344ffafabb8552549441517b04df";
+    version = "c60841d57ffe90c58b845298e873b63cca15afdd";
     src = fetchFromGitHub {
       owner = "Mic92";
       repo = "sops-nix";
-      rev = "d797e27c9d03344ffafabb8552549441517b04df";
+      rev = "c60841d57ffe90c58b845298e873b63cca15afdd";
       fetchSubmodules = false;
-      sha256 = "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=";
+      sha256 = "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=";
     };
-    date = "2026-12-03";
+    date = "2026-12-05";
   };
   technitium-dns-server = {
     pname = "technitium-dns-server";
@@ -150,13 +150,13 @@
   };
   victoriametrics-cluster = {
     pname = "victoriametrics-cluster";
-    version = "v1.157.0-cluster";
+    version = "v1.158.0-cluster";
     src = fetchFromGitHub {
       owner = "VictoriaMetrics";
       repo = "VictoriaMetrics";
-      rev = "v1.157.0-cluster";
+      rev = "v1.158.0-cluster";
       fetchSubmodules = false;
-      sha256 = "sha256-ZqgzZpp89Ia6OX39QAwRheQ7c3qQ50h+4Gbh7oNGhis=";
+      sha256 = "sha256-2HNY57X5FEsYScpuZpVxon7UmDtDJXPjjUskc5mNVIg=";
     };
   };
   zabbix74 = {

@@ -172,7 +172,7 @@
     },
     "sops-install-secrets": {
         "cargoLock": null,
-        "date": "2026-12-03",
+        "date": "2026-12-05",
         "extract": null,
         "name": "sops-install-secrets",
         "passthru": null,
@@ -184,12 +184,12 @@
             "name": null,
             "owner": "Mic92",
             "repo": "sops-nix",
-            "rev": "d797e27c9d03344ffafabb8552549441517b04df",
-            "sha256": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
+            "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
+            "sha256": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "d797e27c9d03344ffafabb8552549441517b04df"
+        "version": "c60841d57ffe90c58b845298e873b63cca15afdd"
     },
     "technitium-dns-server": {
         "cargoLock": null,
@@ -277,12 +277,12 @@
             "name": null,
             "owner": "VictoriaMetrics",
             "repo": "VictoriaMetrics",
-            "rev": "v1.157.0-cluster",
-            "sha256": "sha256-ZqgzZpp89Ia6OX39QAwRheQ7c3qQ50h+4Gbh7oNGhis=",
+            "rev": "v1.158.0-cluster",
+            "sha256": "sha256-2HNY57X5FEsYScpuZpVxon7UmDtDJXPjjUskc5mNVIg=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.157.0-cluster"
+        "version": "v1.158.0-cluster"
     },
     "zabbix74": {
         "cargoLock": null,
