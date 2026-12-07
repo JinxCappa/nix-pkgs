@@ -89,13 +89,13 @@
   };
   rustdesk = {
     pname = "rustdesk";
-    version = "1.5.3";
+    version = "1.5.4";
     src = fetchFromGitHub {
       owner = "rustdesk";
       repo = "rustdesk";
-      rev = "1.5.3";
+      rev = "1.5.4";
       fetchSubmodules = true;
-      sha256 = "sha256-XeVg8dIIabvQddRxU2Doqj+vQCJTXHwYSHL8G5UlAWc=";
+      sha256 = "sha256-S1/U2H8RSXdYafN42/8qF7QUKLyIbLqoYWZ8c0InrN4=";
     };
   };
   sops-install-secrets = {
