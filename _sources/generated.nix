@@ -39,26 +39,26 @@
   };
   netbird = {
     pname = "netbird";
-    version = "v0.84.1";
+    version = "v0.85.0";
     src = fetchFromGitHub {
       owner = "netbirdio";
       repo = "netbird";
-      rev = "v0.84.1";
+      rev = "v0.85.0";
       fetchSubmodules = true;
-      sha256 = "sha256-M1ATAwUM9JAXXzX8zjlfOs4r7cIto287rXYOgoWnxkM=";
+      sha256 = "sha256-z5H0NEFbbY1/q02ugpS+MTFsVkVWL/mMr+cypQ3IlEA=";
     };
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "2dee1cb94f5221de0bc13f4f3fa3680d58207f9e";
+    version = "f79c2db60460731cf79b10e7e05a86e4cb7726b9";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "2dee1cb94f5221de0bc13f4f3fa3680d58207f9e";
+      rev = "f79c2db60460731cf79b10e7e05a86e4cb7726b9";
       fetchSubmodules = false;
-      sha256 = "sha256-y5I3Ejb2hB9rrMzGzZWi2krAEY4DsTMCaO24YZwYfpY=";
+      sha256 = "sha256-lp/hvYEFKfCOBaRgra2iW/DvA54Lz2qm1MEawV1qln8=";
     };
-    date = "2026-12-04";
+    date = "2026-12-07";
   };
   openbao = {
     pname = "openbao";

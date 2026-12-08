@@ -93,7 +93,7 @@ buildGoModule (finalAttrs: {
 
   # vendorHash needs to be updated when source changes
   # Build will fail with correct hash if outdated
-  vendorHash = "sha256-PVwfCc3U3Px1IYafpkoC9GRdurwFlysmokO7IQWxbiE=";
+  vendorHash = "sha256-HooQ/3G0dgKlLw8aBdF4hznLjBC8DxdVw/4HJH8WPIE=";
   # Wails v3's module zip omits Windows-only embedded DLLs. Avoid
   # `go mod vendor`, which resolves those embeds even on non-Windows hosts.
   proxyVendor = true;
