@@ -29,15 +29,15 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-kThFVzXdZtaQFr48PVq0kO5btsxpHCuGCf2canRvWKA=",
+            "sha256": "sha256-pgrdbtF2S76UPAQPDdSQ3126dJPQdWQ6NRLFsfanuLI=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.337.tgz"
+            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.341.tgz"
         },
-        "version": "2.1.337"
+        "version": "2.1.341"
     },
     "deploy-rs": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-10",
         "extract": null,
         "name": "deploy-rs",
         "passthru": null,
@@ -49,12 +49,12 @@
             "name": null,
             "owner": "serokell",
             "repo": "deploy-rs",
-            "rev": "34e1c5895f8bfd00e2dfb12548c0041407dce717",
-            "sha256": "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=",
+            "rev": "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a",
+            "sha256": "sha256-qXGanHYAkL9Jrm1B95Objemsn1XQRIwNNgLMizboyeM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "34e1c5895f8bfd00e2dfb12548c0041407dce717"
+        "version": "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a"
     },
     "netbird": {
         "cargoLock": null,
