@@ -39,13 +39,13 @@
   };
   netbird = {
     pname = "netbird";
-    version = "v0.85.0";
+    version = "v0.85.1";
     src = fetchFromGitHub {
       owner = "netbirdio";
       repo = "netbird";
-      rev = "v0.85.0";
+      rev = "v0.85.1";
       fetchSubmodules = true;
-      sha256 = "sha256-z5H0NEFbbY1/q02ugpS+MTFsVkVWL/mMr+cypQ3IlEA=";
+      sha256 = "sha256-2YULryoX6N0mqUV6hGZ2ThXb/0i4RPntmjA27CbihCU=";
     };
   };
   oh-my-zsh = {
@@ -73,10 +73,10 @@
   };
   remotepc-host = {
     pname = "remotepc-host";
-    version = "6.12.7";
+    version = "6.13.0";
     src = fetchurl {
       url = "https://static.remotepc.com/downloads/rpc/310320/remotepc-host.deb";
-      sha256 = "sha256-hfVCvOraDAEDV3rdpyl57cchWKfUYWnOzqNSLkR+tPk=";
+      sha256 = "sha256-yATvXaAYOzofn0Kcvu/pfNadD9MT3T813Pem8O+/th0=";
     };
   };
   remotepc-host-pi64 = {
