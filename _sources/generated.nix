@@ -27,15 +27,15 @@
   };
   deploy-rs = {
     pname = "deploy-rs";
-    version = "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a";
+    version = "07701b40fba193c5c924ad3687f22ee964dcf316";
     src = fetchFromGitHub {
       owner = "serokell";
       repo = "deploy-rs";
-      rev = "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a";
+      rev = "07701b40fba193c5c924ad3687f22ee964dcf316";
       fetchSubmodules = false;
-      sha256 = "sha256-qXGanHYAkL9Jrm1B95Objemsn1XQRIwNNgLMizboyeM=";
+      sha256 = "sha256-kOsxcpzWUT68U0WxUbkYLR209opCydyDJRb2/jpbptI=";
     };
-    date = "2026-12-10";
+    date = "2026-12-14";
   };
   netbird = {
     pname = "netbird";
@@ -139,13 +139,13 @@
   };
   vector = {
     pname = "vector";
-    version = "v0.63.0";
+    version = "v0.64.0";
     src = fetchFromGitHub {
       owner = "vectordotdev";
       repo = "vector";
-      rev = "v0.63.0";
+      rev = "v0.64.0";
       fetchSubmodules = false;
-      sha256 = "sha256-ZlfIWwRgPgHR8+55AVEF2k+BvO2DylUoWuFHMS+0q8c=";
+      sha256 = "sha256-y98i6tmhWrKO1/TVaVRu+aGW/WSsSbaAuvGDa0Aox/A=";
     };
   };
   victoriametrics-cluster = {

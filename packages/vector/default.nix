@@ -37,7 +37,7 @@ rustPlatform.buildRustPackage {
 
   # cargoHash needs to be updated when source changes
   # Build will fail with correct hash if outdated
-  cargoHash = "sha256-Yk1Rkz7q4b1qklfCkUxJCdH8FJFQyuQ0QfT3k+rIZNM=";
+  cargoHash = "sha256-714VnMqIzyBPiZWyR724J2uxKMwuwIRW6CObd9qvqFc=";
 
   nativeBuildInputs =
     [
