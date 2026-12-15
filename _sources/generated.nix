@@ -19,21 +19,21 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.346";
+    version = "2.1.347";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.346.tgz";
-      sha256 = "sha256-KYmHolh1F7QDnmj6PgE5TsC/475yff8eET90IYwy/Q4=";
+      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.347.tgz";
+      sha256 = "sha256-5/7Jxm+wpdX6pxZg4TznIsF0NnWDa5vYCIFfk6y4oPU=";
     };
   };
   deploy-rs = {
     pname = "deploy-rs";
-    version = "07701b40fba193c5c924ad3687f22ee964dcf316";
+    version = "0dda8bf218e333833cb7490fab343f86c5e26237";
     src = fetchFromGitHub {
       owner = "serokell";
       repo = "deploy-rs";
-      rev = "07701b40fba193c5c924ad3687f22ee964dcf316";
+      rev = "0dda8bf218e333833cb7490fab343f86c5e26237";
       fetchSubmodules = false;
-      sha256 = "sha256-kOsxcpzWUT68U0WxUbkYLR209opCydyDJRb2/jpbptI=";
+      sha256 = "sha256-KFW8PbTm27l0LlIF98I5TprjrFcnWW5trr3DjbMG04U=";
     };
     date = "2026-12-14";
   };
@@ -50,15 +50,15 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "c87fd60c1f296ba825432342cb9401d072ccff5d";
+    version = "119916dfc2629d3878b9b7ab33282249ac1856e1";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "c87fd60c1f296ba825432342cb9401d072ccff5d";
+      rev = "119916dfc2629d3878b9b7ab33282249ac1856e1";
       fetchSubmodules = false;
-      sha256 = "sha256-h4Y3KXHOzDV1TAPMJzj5+EZFPiJ2B5IffxFe7puGcnw=";
+      sha256 = "sha256-UayQlS6brYomxcxL3CTOiLyYVRvWhcwotPkUcGVjqKY=";
     };
-    date = "2026-12-13";
+    date = "2026-12-14";
   };
   openbao = {
     pname = "openbao";
