@@ -50,15 +50,15 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "119916dfc2629d3878b9b7ab33282249ac1856e1";
+    version = "4f609c7c463d944971b384cae7d4d3d199bbf907";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "119916dfc2629d3878b9b7ab33282249ac1856e1";
+      rev = "4f609c7c463d944971b384cae7d4d3d199bbf907";
       fetchSubmodules = false;
-      sha256 = "sha256-UayQlS6brYomxcxL3CTOiLyYVRvWhcwotPkUcGVjqKY=";
+      sha256 = "sha256-Qo9wSVsMpV3TPURTP4CGgSI1rgUsZMk4hJjJeUfAc0Y=";
     };
-    date = "2026-12-14";
+    date = "2026-12-15";
   };
   openbao = {
     pname = "openbao";
@@ -73,10 +73,10 @@
   };
   remotepc-host = {
     pname = "remotepc-host";
-    version = "6.13.0";
+    version = "6.13.1";
     src = fetchurl {
       url = "https://static.remotepc.com/downloads/rpc/310320/remotepc-host.deb";
-      sha256 = "sha256-yATvXaAYOzofn0Kcvu/pfNadD9MT3T813Pem8O+/th0=";
+      sha256 = "sha256-gut8hKsaivYQqeqNcs1N7l7Ch7FrI6m6EO6e3XYXbeo=";
     };
   };
   remotepc-host-pi64 = {
