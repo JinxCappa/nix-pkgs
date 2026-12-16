@@ -29,11 +29,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-5/7Jxm+wpdX6pxZg4TznIsF0NnWDa5vYCIFfk6y4oPU=",
+            "sha256": "sha256-CnPxnVRDEZxzbfSGeFUOlcNCcdzZGya+qwyquMjprAQ=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.347.tgz"
+            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.348.tgz"
         },
-        "version": "2.1.347"
+        "version": "2.1.348"
     },
     "deploy-rs": {
         "cargoLock": null,
