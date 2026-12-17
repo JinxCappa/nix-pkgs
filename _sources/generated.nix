@@ -19,10 +19,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.348";
+    version = "2.1.351";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.348.tgz";
-      sha256 = "sha256-CnPxnVRDEZxzbfSGeFUOlcNCcdzZGya+qwyquMjprAQ=";
+      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.351.tgz";
+      sha256 = "sha256-vaKdViq6sR8mHPYW+DlGi6r0EqWs2OhxnWzhQdi3GsY=";
     };
   };
   deploy-rs = {
@@ -50,13 +50,13 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "267fbbc3d127a9d657c457d69c412e08256a9c04";
+    version = "00c141115932577ef6b619e18e9238bf3ffdb283";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "267fbbc3d127a9d657c457d69c412e08256a9c04";
+      rev = "00c141115932577ef6b619e18e9238bf3ffdb283";
       fetchSubmodules = false;
-      sha256 = "sha256-vc2soaXUyNV3W+wshCAYx/uFs5oDdhnnrRGmRmUUL2g=";
+      sha256 = "sha256-H6LHXM/Z23gIKhXBca9ujvbDWi9MpbWCRKR6lRiDdBc=";
     };
     date = "2026-12-16";
   };
@@ -76,7 +76,7 @@
     version = "6.13.1";
     src = fetchurl {
       url = "https://static.remotepc.com/downloads/rpc/310320/remotepc-host.deb";
-      sha256 = "sha256-yATvXaAYOzofn0Kcvu/pfNadD9MT3T813Pem8O+/th0=";
+      sha256 = "sha256-gut8hKsaivYQqeqNcs1N7l7Ch7FrI6m6EO6e3XYXbeo=";
     };
   };
   remotepc-host-pi64 = {

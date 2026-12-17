@@ -29,11 +29,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-CnPxnVRDEZxzbfSGeFUOlcNCcdzZGya+qwyquMjprAQ=",
+            "sha256": "sha256-vaKdViq6sR8mHPYW+DlGi6r0EqWs2OhxnWzhQdi3GsY=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.348.tgz"
+            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.351.tgz"
         },
-        "version": "2.1.348"
+        "version": "2.1.351"
     },
     "deploy-rs": {
         "cargoLock": null,
@@ -91,12 +91,12 @@
             "name": null,
             "owner": "ohmyzsh",
             "repo": "ohmyzsh",
-            "rev": "267fbbc3d127a9d657c457d69c412e08256a9c04",
-            "sha256": "sha256-vc2soaXUyNV3W+wshCAYx/uFs5oDdhnnrRGmRmUUL2g=",
+            "rev": "00c141115932577ef6b619e18e9238bf3ffdb283",
+            "sha256": "sha256-H6LHXM/Z23gIKhXBca9ujvbDWi9MpbWCRKR6lRiDdBc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "267fbbc3d127a9d657c457d69c412e08256a9c04"
+        "version": "00c141115932577ef6b619e18e9238bf3ffdb283"
     },
     "openbao": {
         "cargoLock": null,
@@ -128,7 +128,7 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-yATvXaAYOzofn0Kcvu/pfNadD9MT3T813Pem8O+/th0=",
+            "sha256": "sha256-gut8hKsaivYQqeqNcs1N7l7Ch7FrI6m6EO6e3XYXbeo=",
             "type": "url",
             "url": "https://static.remotepc.com/downloads/rpc/310320/remotepc-host.deb"
         },
