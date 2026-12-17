@@ -73,10 +73,10 @@
   };
   remotepc-host = {
     pname = "remotepc-host";
-    version = "6.13.1";
+    version = "6.13.2";
     src = fetchurl {
       url = "https://static.remotepc.com/downloads/rpc/310320/remotepc-host.deb";
-      sha256 = "sha256-gut8hKsaivYQqeqNcs1N7l7Ch7FrI6m6EO6e3XYXbeo=";
+      sha256 = "sha256-LNDD2yqCxq9ZxBckEBiEwXvdTQ8ICiy6hUpjpHog8mc=";
     };
   };
   remotepc-host-pi64 = {
