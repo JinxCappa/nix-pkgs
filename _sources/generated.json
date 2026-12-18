@@ -143,11 +143,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-z5OSyxWd4yGsyBjEgrfYWm/Ll4hCtQz463p3QoEkmFk=",
+            "sha256": "sha256-oOiF2WPhU/OS8OvG5lZhjJ2Tu4l96NF1vRRC2UiZvOI=",
             "type": "url",
             "url": "https://static.remotepc.com/downloads/rpc/310320/remotepc-host-pi64.deb"
         },
-        "version": "6.12.4"
+        "version": "6.13.2"
     },
     "rustdesk": {
         "cargoLock": null,

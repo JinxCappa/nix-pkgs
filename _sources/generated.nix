@@ -81,10 +81,10 @@
   };
   remotepc-host-pi64 = {
     pname = "remotepc-host-pi64";
-    version = "6.12.4";
+    version = "6.13.2";
     src = fetchurl {
       url = "https://static.remotepc.com/downloads/rpc/310320/remotepc-host-pi64.deb";
-      sha256 = "sha256-z5OSyxWd4yGsyBjEgrfYWm/Ll4hCtQz463p3QoEkmFk=";
+      sha256 = "sha256-oOiF2WPhU/OS8OvG5lZhjJ2Tu4l96NF1vRRC2UiZvOI=";
     };
   };
   rustdesk = {
