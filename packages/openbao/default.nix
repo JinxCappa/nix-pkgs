@@ -19,7 +19,7 @@ let
       inherit version;
       inherit (source) src;
 
-      vendorHash = "sha256-cc3sKhXlgYNmKYAVZp6uR1l3IEQbPkVNb2jfdnLV1VY=";
+      vendorHash = "sha256-aMBLBMmQDJvMqSzlufRm0CfXyt3DcExeV1XDuvHEvPM=";
 
       proxyVendor = true;
 

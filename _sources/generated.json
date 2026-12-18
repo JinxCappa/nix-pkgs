@@ -29,11 +29,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-vaKdViq6sR8mHPYW+DlGi6r0EqWs2OhxnWzhQdi3GsY=",
+            "sha256": "sha256-Q8FezJpLf8pFDWjiBFrI+lCVoGrj/66WbEmaOFhlxiw=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.351.tgz"
+            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.352.tgz"
         },
-        "version": "2.1.351"
+        "version": "2.1.352"
     },
     "deploy-rs": {
         "cargoLock": null,
@@ -70,12 +70,12 @@
             "name": null,
             "owner": "netbirdio",
             "repo": "netbird",
-            "rev": "v0.85.1",
-            "sha256": "sha256-2YULryoX6N0mqUV6hGZ2ThXb/0i4RPntmjA27CbihCU=",
+            "rev": "v0.85.2",
+            "sha256": "sha256-XNaP3e31k7KJhheHUU0s37l9INj3FRqK+N19H1hEYL8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.85.1"
+        "version": "v0.85.2"
     },
     "oh-my-zsh": {
         "cargoLock": null,
@@ -112,12 +112,12 @@
             "name": null,
             "owner": "openbao",
             "repo": "openbao",
-            "rev": "v2.7.3",
-            "sha256": "sha256-gUF25hjy6DOAqjlMhUvyzhu8rhSU5eQm6qhxI8KVp1o=",
+            "rev": "v2.7.4",
+            "sha256": "sha256-otfzEE66lfIT6C0GQJ6KxiEb6fIXr02iDN4wo1un07c=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.7.3"
+        "version": "v2.7.4"
     },
     "remotepc-host": {
         "cargoLock": null,

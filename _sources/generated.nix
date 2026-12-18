@@ -19,10 +19,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.351";
+    version = "2.1.352";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.351.tgz";
-      sha256 = "sha256-vaKdViq6sR8mHPYW+DlGi6r0EqWs2OhxnWzhQdi3GsY=";
+      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.352.tgz";
+      sha256 = "sha256-Q8FezJpLf8pFDWjiBFrI+lCVoGrj/66WbEmaOFhlxiw=";
     };
   };
   deploy-rs = {
@@ -39,13 +39,13 @@
   };
   netbird = {
     pname = "netbird";
-    version = "v0.85.1";
+    version = "v0.85.2";
     src = fetchFromGitHub {
       owner = "netbirdio";
       repo = "netbird";
-      rev = "v0.85.1";
+      rev = "v0.85.2";
       fetchSubmodules = true;
-      sha256 = "sha256-2YULryoX6N0mqUV6hGZ2ThXb/0i4RPntmjA27CbihCU=";
+      sha256 = "sha256-XNaP3e31k7KJhheHUU0s37l9INj3FRqK+N19H1hEYL8=";
     };
   };
   oh-my-zsh = {
@@ -62,13 +62,13 @@
   };
   openbao = {
     pname = "openbao";
-    version = "v2.7.3";
+    version = "v2.7.4";
     src = fetchFromGitHub {
       owner = "openbao";
       repo = "openbao";
-      rev = "v2.7.3";
+      rev = "v2.7.4";
       fetchSubmodules = false;
-      sha256 = "sha256-gUF25hjy6DOAqjlMhUvyzhu8rhSU5eQm6qhxI8KVp1o=";
+      sha256 = "sha256-otfzEE66lfIT6C0GQJ6KxiEb6fIXr02iDN4wo1un07c=";
     };
   };
   remotepc-host = {
