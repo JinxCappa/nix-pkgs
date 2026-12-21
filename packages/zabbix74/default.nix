@@ -6,7 +6,7 @@
 }:
 
 let
-  agent2VendorHash = "sha256-nw5l5mu/nJD+QsbRtg9SjiZIq86CTAU5F9unrn9hDik=";
+  agent2VendorHash = "sha256-WdWbf2AttirLSjggVfwR+0ThpIRsNYFrp5FYLooX5L8=";
 in
 callPackage ../zabbix/common.nix {
   zabbixSource = sources.zabbix74;

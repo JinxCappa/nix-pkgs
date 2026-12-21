@@ -50,13 +50,13 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "ed33bfec5bad16c62298af5b2a45a18c41eff314";
+    version = "0893db3e715cd36b26095739aa6ea546d6cf77fc";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "ed33bfec5bad16c62298af5b2a45a18c41eff314";
+      rev = "0893db3e715cd36b26095739aa6ea546d6cf77fc";
       fetchSubmodules = false;
-      sha256 = "sha256-5yrIzma3S+w8D9CRqQT/biXxrbBiaZx7UT38+nnEoKE=";
+      sha256 = "sha256-7w1VGcuTfhhNueM8RTzNaCyz2kZslrTUFNm1E14MF64=";
     };
     date = "2026-12-21";
   };
@@ -161,13 +161,13 @@
   };
   zabbix74 = {
     pname = "zabbix74";
-    version = "7.4.16";
+    version = "7.4.17";
     src = fetchFromGitHub {
       owner = "zabbix";
       repo = "zabbix";
-      rev = "7.4.16";
+      rev = "7.4.17";
       fetchSubmodules = false;
-      sha256 = "sha256-dTo3W7vt59CbX+gaH4o8v6ppGvRNpXuWw4g8kdNK46A=";
+      sha256 = "sha256-feZF+pdoY7Y8Oz3arvx/1kKmvrAmuPcCbWCbDxDMcls=";
     };
   };
   zabbix80pre = {
