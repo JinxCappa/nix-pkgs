@@ -50,15 +50,15 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "3655f0065ddc5d5c53211581de215a3d7f95ed5b";
+    version = "ed33bfec5bad16c62298af5b2a45a18c41eff314";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "3655f0065ddc5d5c53211581de215a3d7f95ed5b";
+      rev = "ed33bfec5bad16c62298af5b2a45a18c41eff314";
       fetchSubmodules = false;
-      sha256 = "sha256-g1jcElIu4KV74xJO/iq55fIQwpMnTDUUvIbeUrBhwoo=";
+      sha256 = "sha256-5yrIzma3S+w8D9CRqQT/biXxrbBiaZx7UT38+nnEoKE=";
     };
-    date = "2026-12-20";
+    date = "2026-12-21";
   };
   openbao = {
     pname = "openbao";
@@ -150,13 +150,13 @@
   };
   victoriametrics-cluster = {
     pname = "victoriametrics-cluster";
-    version = "v1.158.0-cluster";
+    version = "v1.159.0-cluster";
     src = fetchFromGitHub {
       owner = "VictoriaMetrics";
       repo = "VictoriaMetrics";
-      rev = "v1.158.0-cluster";
+      rev = "v1.159.0-cluster";
       fetchSubmodules = false;
-      sha256 = "sha256-2HNY57X5FEsYScpuZpVxon7UmDtDJXPjjUskc5mNVIg=";
+      sha256 = "sha256-thD3UGv8s4AzhZ2XWheCGghb61aBOxHZCk1Pk9vT0rY=";
     };
   };
   zabbix74 = {
