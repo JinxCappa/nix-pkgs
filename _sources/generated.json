@@ -29,11 +29,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-7F0BtfG4DMaHC4SWZCWnqOW3eddr1Z7QVk1mXBrikxY=",
+            "sha256": "sha256-wrI2ud7NXxU+mDk9CB9fZJhY3aifbsO6hvL3jy3rWjM=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.353.tgz"
+            "url": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.354.tgz"
         },
-        "version": "2.1.353"
+        "version": "2.1.354"
     },
     "deploy-rs": {
         "cargoLock": null,
@@ -235,12 +235,12 @@
             "name": null,
             "owner": "hashicorp",
             "repo": "vault",
-            "rev": "v2.2.2",
-            "sha256": "sha256-Xh59Pcvk3fD0HTbELOoAGIHLYTAYOgUe0fpJMdqQw70=",
+            "rev": "v2.2.3",
+            "sha256": "sha256-RDgawrc30T9C4wcg8l2rTiSo56cgrgcDTJdZDb3XOIc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.2.2"
+        "version": "v2.2.3"
     },
     "vector": {
         "cargoLock": null,

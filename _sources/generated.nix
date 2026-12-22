@@ -19,10 +19,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.353";
+    version = "2.1.354";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.353.tgz";
-      sha256 = "sha256-7F0BtfG4DMaHC4SWZCWnqOW3eddr1Z7QVk1mXBrikxY=";
+      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.354.tgz";
+      sha256 = "sha256-wrI2ud7NXxU+mDk9CB9fZJhY3aifbsO6hvL3jy3rWjM=";
     };
   };
   deploy-rs = {
@@ -128,13 +128,13 @@
   };
   vault = {
     pname = "vault";
-    version = "v2.2.2";
+    version = "v2.2.3";
     src = fetchFromGitHub {
       owner = "hashicorp";
       repo = "vault";
-      rev = "v2.2.2";
+      rev = "v2.2.3";
       fetchSubmodules = false;
-      sha256 = "sha256-Xh59Pcvk3fD0HTbELOoAGIHLYTAYOgUe0fpJMdqQw70=";
+      sha256 = "sha256-RDgawrc30T9C4wcg8l2rTiSo56cgrgcDTJdZDb3XOIc=";
     };
   };
   vector = {

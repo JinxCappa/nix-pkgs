@@ -32,7 +32,7 @@ in
 
   src = sources.vault.src;
 
-  vendorHash = "sha256-SsrKAscgdaMGD8Xrau0+hHczIIZwxXG5NPB9Eeudco0=";
+  vendorHash = "sha256-nhP/xkaxzEtWms72JwYs84poeHupGdJyR2Q/j7t9pNA=";
 
   proxyVendor = true;
 
