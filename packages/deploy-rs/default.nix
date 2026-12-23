@@ -11,7 +11,7 @@ rustPlatform.buildRustPackage {
 
   # cargoHash needs to be updated when source changes
   # Build will fail with correct hash if outdated
-  cargoHash = "sha256-juuOTCViNjtUcOkwY7MJtAvHegCkTrfHzAjmlJymC/A=";
+  cargoHash = "sha256-ZpaXWP1VcIg2xtloMsz+xvx+zirmG7BhJK6a/0q3vx4=";
 
   meta = {
     description = "Multi-profile Nix-flake deploy tool";

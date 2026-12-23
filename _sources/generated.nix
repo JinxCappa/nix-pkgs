@@ -27,15 +27,15 @@
   };
   deploy-rs = {
     pname = "deploy-rs";
-    version = "0dda8bf218e333833cb7490fab343f86c5e26237";
+    version = "0ce0cab976b2b9fad4ebbe21d366300830f4a67a";
     src = fetchFromGitHub {
       owner = "serokell";
       repo = "deploy-rs";
-      rev = "0dda8bf218e333833cb7490fab343f86c5e26237";
+      rev = "0ce0cab976b2b9fad4ebbe21d366300830f4a67a";
       fetchSubmodules = false;
-      sha256 = "sha256-KFW8PbTm27l0LlIF98I5TprjrFcnWW5trr3DjbMG04U=";
+      sha256 = "sha256-kGDkmMIvKt7Kiq3tzIa+iHVVG2SPH+6tNcbm57sp65U=";
     };
-    date = "2026-12-14";
+    date = "2026-12-23";
   };
   netbird = {
     pname = "netbird";
