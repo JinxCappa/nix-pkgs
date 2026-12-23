@@ -19,10 +19,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.356";
+    version = "2.1.357";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.356.tgz";
-      sha256 = "sha256-Byz9R1xnBO2rcHloFqakkROO6QHS0ucQPSSrp9jQVvk=";
+      url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.357.tgz";
+      sha256 = "sha256-tB4Wzq6s87EzNNlQvlMsjaN8uSf0gQBMDPAQXSrARck=";
     };
   };
   deploy-rs = {
