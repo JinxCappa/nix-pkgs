@@ -5,5 +5,5 @@ caddy.withPlugins {
     "github.com/mholt/caddy-l4@${sources.caddy-l4.version}"
   ];
 
-  hash = "sha256-twZqaTXvLUkywYEut5nYvFM3zoXa8AotXltz+gUZV30=";
+  hash = "sha256-kQXG/LLA+PDQTq25U/h+aG02xvqRt/j+F1nNny7CRu8=";
 }
