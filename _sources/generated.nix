@@ -39,26 +39,26 @@
   };
   netbird = {
     pname = "netbird";
-    version = "v0.86.0";
+    version = "v0.86.1";
     src = fetchFromGitHub {
       owner = "netbirdio";
       repo = "netbird";
-      rev = "v0.86.0";
+      rev = "v0.86.1";
       fetchSubmodules = true;
-      sha256 = "sha256-wfR/Ui46StjZ8DLpThefM+EBe8lmXhSbIh9bMD/CBcI=";
+      sha256 = "sha256-ghOBJe9WTpTyDSZU47XghbI5CIa0/rIhbnEmO0GyOqo=";
     };
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "35520679fe1743d5d32c95d400360c7cae619bc9";
+    version = "aa66aabd6b64e90c66d9e177bcd0d8e01c0201a5";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "35520679fe1743d5d32c95d400360c7cae619bc9";
+      rev = "aa66aabd6b64e90c66d9e177bcd0d8e01c0201a5";
       fetchSubmodules = false;
-      sha256 = "sha256-tdmFR568qGb6rB2ckaF+pH796kIgT+skNki4z0kxSBo=";
+      sha256 = "sha256-8cYMbJyMZdCbtnB8y9SYzd7fMFBdz/srB7rRekpHUdM=";
     };
-    date = "2026-12-27";
+    date = "2026-12-28";
   };
   openbao = {
     pname = "openbao";
@@ -73,10 +73,10 @@
   };
   remotepc-host = {
     pname = "remotepc-host";
-    version = "6.13.2";
+    version = "6.13.3";
     src = fetchurl {
       url = "https://static.remotepc.com/downloads/rpc/310320/remotepc-host.deb";
-      sha256 = "sha256-LNDD2yqCxq9ZxBckEBiEwXvdTQ8ICiy6hUpjpHog8mc=";
+      sha256 = "sha256-1w2zRTDMwo5SI4EMtr53JJPXRj3Mr138WfRXDbpSdNE=";
     };
   };
   remotepc-host-pi64 = {
