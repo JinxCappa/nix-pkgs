@@ -50,13 +50,13 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "d09458c2282c787c51e6fbc7bbdf21e91e57eb9d";
+    version = "35520679fe1743d5d32c95d400360c7cae619bc9";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "d09458c2282c787c51e6fbc7bbdf21e91e57eb9d";
+      rev = "35520679fe1743d5d32c95d400360c7cae619bc9";
       fetchSubmodules = false;
-      sha256 = "sha256-ptGHqcYUf454WPkrjw6FCCujvvnK53oCLHtDUSi4+Mc=";
+      sha256 = "sha256-tdmFR568qGb6rB2ckaF+pH796kIgT+skNki4z0kxSBo=";
     };
     date = "2026-12-27";
   };
