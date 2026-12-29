@@ -79,7 +79,7 @@
     },
     "oh-my-zsh": {
         "cargoLock": null,
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "extract": null,
         "name": "oh-my-zsh",
         "passthru": null,
@@ -91,12 +91,12 @@
             "name": null,
             "owner": "ohmyzsh",
             "repo": "ohmyzsh",
-            "rev": "e6e7b7e896247a4069081ed339c941a956b296e9",
-            "sha256": "sha256-K50CNheaWw2+hGlDwCvpN5UnHOZc1bFzgfeydqxE+eQ=",
+            "rev": "fb8eb6ccb610ea99351a3c8bb76d147f2571fd02",
+            "sha256": "sha256-X9MNzBtYbhCAg3lUoff66ap1YyoRtbQdDwD+rG1+6+Y=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "e6e7b7e896247a4069081ed339c941a956b296e9"
+        "version": "fb8eb6ccb610ea99351a3c8bb76d147f2571fd02"
     },
     "openbao": {
         "cargoLock": null,
