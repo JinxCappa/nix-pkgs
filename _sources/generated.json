@@ -91,12 +91,12 @@
             "name": null,
             "owner": "ohmyzsh",
             "repo": "ohmyzsh",
-            "rev": "aa66aabd6b64e90c66d9e177bcd0d8e01c0201a5",
-            "sha256": "sha256-8cYMbJyMZdCbtnB8y9SYzd7fMFBdz/srB7rRekpHUdM=",
+            "rev": "e6e7b7e896247a4069081ed339c941a956b296e9",
+            "sha256": "sha256-K50CNheaWw2+hGlDwCvpN5UnHOZc1bFzgfeydqxE+eQ=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "aa66aabd6b64e90c66d9e177bcd0d8e01c0201a5"
+        "version": "e6e7b7e896247a4069081ed339c941a956b296e9"
     },
     "openbao": {
         "cargoLock": null,
