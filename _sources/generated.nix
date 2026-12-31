@@ -50,15 +50,15 @@
   };
   oh-my-zsh = {
     pname = "oh-my-zsh";
-    version = "fb8eb6ccb610ea99351a3c8bb76d147f2571fd02";
+    version = "632ed7fc4db05c69070e0aae261a16c0401ce89a";
     src = fetchFromGitHub {
       owner = "ohmyzsh";
       repo = "ohmyzsh";
-      rev = "fb8eb6ccb610ea99351a3c8bb76d147f2571fd02";
+      rev = "632ed7fc4db05c69070e0aae261a16c0401ce89a";
       fetchSubmodules = false;
-      sha256 = "sha256-X9MNzBtYbhCAg3lUoff66ap1YyoRtbQdDwD+rG1+6+Y=";
+      sha256 = "sha256-/cXvxpP7jo3kTmuw9rfnu6w/B4TmXTifFIXwe3Raigo=";
     };
-    date = "2026-12-29";
+    date = "2026-12-31";
   };
   openbao = {
     pname = "openbao";
